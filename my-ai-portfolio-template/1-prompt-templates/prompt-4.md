@@ -2,12 +2,12 @@
 
 **Task:** Review
 
-## Role-Based Prompt
+## Role-Based Prompt (before)
 ```
 You are a senior HR Manager. Review this resume summary and suggest 3 Improvements 
 ```
 
-## Instruction - Based Prompt
+## Instruction - Based Prompt (after)
 ```
 Review this resume summary.
 step 1 : list 3 weaknesses
