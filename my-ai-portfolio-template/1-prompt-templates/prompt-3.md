@@ -1,6 +1,6 @@
 # Prompt 03: <short title>
 
-**Task:** Prediction
+**Task:** Prediction 
 
 ## ZERO SHOT prompt
 ```
