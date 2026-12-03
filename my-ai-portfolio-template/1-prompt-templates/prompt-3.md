@@ -2,12 +2,12 @@
 
 **Task:** Prediction 
 
-## ZERO SHOT prompt
+## ZERO SHOT prompt (before)
 ```
 Predict whether the reply is a query or feedback or complaint, "Do I need a laptop for that"
 ```
 
-## FEW SHOT prompt
+## FEW SHOT prompt (after)
 ```
 Predict whether the reply is a query or feedback or complain, "Do I need a laptop for that"
 example:
