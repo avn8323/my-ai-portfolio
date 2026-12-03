@@ -4,29 +4,29 @@
 
 ## Weak prompt (before)
 ```
-paste the original prompt here
+Explain photosynthesis
 ```
 
 ## Improved prompt (after)
 ```
-ROLE:
-TASK:
-CONTEXT:
-INSTRUCTIONS / CONSTRAINTS:
-FORMAT / AUDIENCE / TONE:
+ROLE: You are a Biology Teacher
+TASK: Explain photosynthesis
+CONTEXT: The student is struggling in Biology
+INSTRUCTIONS: Explain in 5 bullet points, Under 100 words, with one real life example 
+AUDIENCE: class 8 student
 ```
 
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before |  |  |  |  |
-| ChatGPT | after |  |  |  |  |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| ChatGPT | before | 5 | 3 | 4 | 5 |
+| ChatGPT | after | 5 | 5 | 5 | 5 |
+| Gemini | before | 5 | 2 | 3 | 5 |
+| Gemini | after | 5 | 5 | 5 | 5 |
+| Claude | before | 5 | 3 | 4 | 5 |
+| Claude | after | 5 | 5 | 5 | 5 |
+| Copilot | before | 5 | 2 | 3 | 5 |
+| Copilot | after | 5 | 5 | 5 | 5 |
 
 ## Failure observed
 
